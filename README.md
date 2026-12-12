@@ -17,7 +17,7 @@ I build software and explore data to solve practical problems. My interests span
 |---|---|
 | [Credit Risk Prediction](https://github.com/ibrahim-talib-ds/credit-risk-prediction-system-) | Machine learning workflow for estimating loan default risk, including chronological validation and final test evaluation. |
 | [DII Digital Library](https://github.com/ibrahim-talib-ds/dii-digital-library) | Digital library and circulation platform for Dushanbe Innovation Institute, built with Flutter, FastAPI, and PostgreSQL. |
-| [ZORVI](https://github.com/ibrahim-talib-ds/zorvi) | Technology learning and digital marketplace platform using Next.js, TypeScript, FastAPI, and PostgreSQL. |
+| [ibrant](https://github.com/ibrahim-talib-ds/ibrant) | Technology learning and digital marketplace platform using Next.js, TypeScript, FastAPI, and PostgreSQL. |
 | [Spaceship Titanic](https://github.com/ibrahim-talib-ds/Spaceship-Titanic) | Machine learning project focused on preprocessing, feature engineering, and classification. |
 
 ## Technologies
