@@ -1,51 +1,56 @@
 # Ibrahim Talib
 
-**Computer Science Student · Data Science · Machine Learning · Full-Stack Development**
+**Computer Science Undergraduate | Backend Development | Data Science & Machine Learning**
 
-I build software and explore data to solve practical problems. My interests span machine learning, backend engineering, and end-to-end applications—from data preparation and model evaluation to APIs and user-facing products.
+Dushanbe, Tajikistan · [LinkedIn](https://www.linkedin.com/in/ibrahim-talib-ds/) · [Email](mailto:ibrahimutalibu@gmail.com)
 
-## Focus Areas
+I am a Computer Science undergraduate at **Dushanbe Innovation Institute** (2024–2028). I build software applications and work on practical machine-learning projects, with interests in backend engineering, database systems, software engineering, and scientific computing.
 
-- **Data & Machine Learning:** Python, data analysis, feature engineering, classification, model evaluation
-- **Backend Development:** Python, FastAPI, REST APIs, PostgreSQL
-- **Full-Stack Development:** Next.js, React, TypeScript, Flutter
-- **Engineering Practices:** Git, testing, database design, secure authentication
+## Technical Focus
 
-## Selected Projects
+- **Programming:** Python, SQL, Dart, TypeScript, JavaScript
+- **Backend & APIs:** FastAPI, REST APIs, Pydantic
+- **Databases:** PostgreSQL, SQLAlchemy, SQLModel, Alembic
+- **Web & Mobile:** Next.js, React, Flutter
+- **Data Science & ML:** Pandas, NumPy, scikit-learn, CatBoost, exploratory data analysis, classification, model evaluation
+- **Tools:** Git, GitHub, Jupyter
 
-| Project | What it does |
-|---|---|
-| [Credit Risk Prediction](https://github.com/ibrahim-talib-ds/credit-risk-prediction-system-) | Machine learning workflow for estimating loan default risk, including chronological validation and final test evaluation. |
-| [DII Digital Library](https://github.com/ibrahim-talib-ds/dii-digital-library) | Digital library and circulation platform for Dushanbe Innovation Institute, built with Flutter, FastAPI, and PostgreSQL. |
-| [ibrant](https://github.com/ibrahim-talib-ds/ibrant) | Technology learning and digital marketplace platform using Next.js, TypeScript, FastAPI, and PostgreSQL. |
-| [Spaceship Titanic](https://github.com/ibrahim-talib-ds/Spaceship-Titanic) | Machine learning project focused on preprocessing, feature engineering, and classification. |
+## Selected Public Projects
 
-## Technologies
+### [DII Digital Library](https://github.com/ibrahim-talib-ds/dii-digital-library)
+A digital library and circulation platform for students, librarians, and administrators at Dushanbe Innovation Institute. The repository documents a Flutter client, FastAPI backend, PostgreSQL data layer, JWT authentication, and library workflows.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</p>
+**Stack:** Flutter, Dart, Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic.
 
-## Current Direction
+### [Credit Risk Prediction System](https://github.com/ibrahim-talib-ds/credit-risk-prediction-system-)
+A supervised machine-learning project that estimates loan-default risk using LendingClub historical loan data. The documented workflow includes exploratory data analysis, preprocessing, chronological train/validation/test splits, model comparison, CatBoost, and final evaluation.
 
-- Deepening my knowledge of data science and machine learning.
-- Building reliable, useful software products.
-- Improving software architecture, testing, and deployment skills.
-- Contributing to open-source projects and practical technology initiatives.
+**Stack:** Python, Pandas, NumPy, scikit-learn, XGBoost, CatBoost, Matplotlib, Seaborn.
+
+[View the Kaggle notebook](https://www.kaggle.com/code/ibrahimtalib/credit-risk-assessment-using-catboost-and-machine).
+
+## Relevant Coursework
+
+Data Structures and Algorithms · Object-Oriented Programming · Database Management Systems · Operating Systems · Computer Networks · Software Engineering · Artificial Intelligence · Machine Learning · Statistics and Probability · Linear Algebra · Computer Architecture.
+
+## Languages
+
+- Swahili — Fluent
+- English — Intermediate
+- Turkish — Intermediate
+- Tajik — Basic
+- Arabic — Basic
+
+## Current Interests
+
+Backend and software engineering · Database systems · Scientific computing · Distributed systems · Applied machine learning.
 
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/ibrahim-talib-ds/)
 - [GitHub](https://github.com/ibrahim-talib-ds)
+- [Email](mailto:ibrahimutalibu@gmail.com)
 
 ---
 
-*Based in Dushanbe, Tajikistan.*
+*This profile highlights public repositories. Additional projects will be added when their repositories and demonstrations are ready for public viewing.*
