@@ -31,7 +31,7 @@ A full-stack clinic management application with separate workflows for administr
 
 **Technologies:** React, TypeScript, Vite, Python, FastAPI, SQLAlchemy, PostgreSQL, Docker.
 
-### 5. [Credit Risk Prediction — Data Science & Machine Learning](https://github.com/ibrahim-talib-ds/loan-default-risk-prediction)
+### 5. [Credit Risk Prediction — Data Science & Machine Learning](https://github.com/ibrahim-talib-ds/credit-risk-prediction-system-)
 A supervised machine-learning project that estimates loan-default risk using historical LendingClub data. The workflow covers exploratory data analysis, preprocessing, chronological data splitting, model comparison, CatBoost training, and final evaluation on a held-out test set.
 
 **Technologies:** Python, Pandas, NumPy, scikit-learn, CatBoost, XGBoost, Matplotlib, Seaborn.
