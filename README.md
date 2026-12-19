@@ -36,7 +36,7 @@ Data Structures and Algorithms · Object-Oriented Programming · Database Manage
 ## Languages
 
 - Swahili — Fluent
-- English — Intermediate
+- English — Upper-intermediate
 - Turkish — Intermediate
 - Tajik — Basic
 - Arabic — Basic
